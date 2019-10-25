@@ -6,6 +6,7 @@
 |     3         |   Building ML model   |     3         |
 |     4         |   Designing user exp  |     2         |
 |     5         |   Connect Model       |     2         |
+|     6         |   Connect Controller/View       |     2         |
 
 Note: Each user point denotes a day
 
